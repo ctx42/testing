@@ -215,8 +215,7 @@ that are illegal or problematic in filenames on common platforms
 coverage profiles, test artifacts, IDE runners, and CI systems that derive
 filenames from subtest names.
 
-See the rule `subtest-names.md` in the Go quality skills for the full
-rationale and recommended character set.
+The `code:style` skill holds the full rule and the recommended character set.
 
 ### Tests That Mutate Package Globals
 
